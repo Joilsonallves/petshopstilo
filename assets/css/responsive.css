@@ -1,0 +1,61 @@
+/* Notebook menor, tablet: menu hambúrguer */
+@media (max-width:1100px){
+  #menu-toggle{display:grid}
+  #menu{position:fixed;inset:76px 0 0 0;display:flex;flex-direction:column;align-items:stretch;gap:20px;padding:20px 24px 40px;background:var(--branco);overflow-y:auto;visibility:hidden;opacity:0;translate:0 -10px;transition:.22s;height:calc(100dvh - 76px)}
+  #menu.open{visibility:visible;opacity:1;translate:0 0}
+  #menu ul{flex-direction:column}
+  #menu li a{font-size:1.15rem;padding:13px 18px}
+  body.menu-open{overflow:hidden}
+  body.menu-open .float-wa,body.menu-open .to-top{display:none}
+}
+@media (min-width:1101px){.menu-cta{display:none}}
+
+/* Tablet */
+@media (max-width:900px){
+  .section{padding:72px 0}
+  .hero-in,.split,.booking{grid-template-columns:1fr;gap:40px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .hero{text-align:center}
+  .hero .actions{justify-content:center}
+  .lead{margin-inline:auto}
+  .booking-intro{position:static}
+  .about-photo{max-width:460px;margin-inline:auto}
+  .gallery{grid-template-columns:repeat(3,1fr)}
+}
+
+/* Smartphone: experiência própria */
+@media (max-width:640px){
+  body{font-size:1rem}
+  body.at-top .float-wa{visibility:hidden}
+  /* foto primeiro, como no mockup mobile */
+  .hero{padding:34px 0 84px}
+  .hero-media{order:-1;width:min(78vw,340px)}
+  .hero-photo{border-width:8px;box-shadow:0 16px 34px rgba(90,60,0,.2),0 0 0 10px rgba(255,153,31,.55)}
+  .hero-in{gap:44px}
+  .hero-tag{font-size:.82rem;padding:9px 14px}
+  .eyebrow{font-size:.82rem}
+  .hero .actions .btn,.contact .actions .btn{width:100%}
+  .p2,.p3,.p5{display:none}
+  .paw{width:40px;height:40px}
+  .features .grid-3{grid-template-columns:1fr;gap:14px}
+  .feature{display:grid;grid-template-columns:auto 1fr;column-gap:16px;text-align:left;padding:20px}
+  .feature .badge{grid-row:span 2;width:52px;height:52px;margin:0;font-size:1.3rem}
+  .feature h3{font-size:1.1rem;margin:0 0 4px}
+  /* produtos em duas colunas compactas */
+  .products{grid-template-columns:repeat(2,1fr);gap:12px}
+  .product{padding:20px 12px;border-radius:22px}
+  .product-art{width:76px;height:76px;font-size:2.2rem;margin-bottom:12px}
+  .product h3{font-size:1.1rem}
+  .product p{font-size:.9rem;line-height:1.45}
+  .product .btn{width:100%;font-size:.85rem;padding:.5em .6em;line-height:1.2}
+  .grid-2,.grid-3:not(.products){grid-template-columns:1fr}
+  .service-body .btn,.grooming .center .btn{width:100%}
+  .form{grid-template-columns:1fr;padding:22px 18px;margin-inline:-6px}
+  .gallery{grid-template-columns:repeat(2,1fr);gap:10px}
+  .about-photo{width:calc(100% - 12px);margin-left:0;box-shadow:12px 12px 0 var(--amarelo)}
+  .footer-in,.credit{flex-direction:column;text-align:center;align-items:center}
+}
+@media (max-width:360px){
+  .brand{font-size:1.15rem}
+  .products{grid-template-columns:1fr}
+}
